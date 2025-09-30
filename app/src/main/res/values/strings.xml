@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Practico3Final</string>
+    <string name="navigation_drawer_open">Abrir el cajón de navegación</string>
+    <string name="navigation_drawer_close">Cerrar el cajón de navegación</string>
+    <string name="nav_header_title">Productos</string>
+    <string name="nav_header_subtitle">Nahuel Lucero Molina</string>
+    <string name="nav_header_desc">Encabezado de navegación</string>
+    <string name="action_settings">Configuraciones</string>
+
+
+    <string name="menu_home">Listar</string>
+    <string name="menu_gallery">Cargar</string>
+    <string name="menu_slideshow">Salir</string>
+</resources>
